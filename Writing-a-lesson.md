@@ -29,7 +29,7 @@ Markdown goes here.
 Below you'll find a list of all the values you can set. Ignore anything afte `#`s, those are comments:
 
 ```yaml
-layout: lesson # This tells us you're writing a lesson
+layout: lesson # This tells us you're writing a lesson. DO NOT change this.
 title: Your page title here
 video: Youtube video URL here # If you want a big, front and center video for the page (similar to Khan Academy) add this tag.
 nav_order: 1 # If you have multiple pages in a lesson, order them by number here
